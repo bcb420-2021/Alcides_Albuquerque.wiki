@@ -1,4 +1,4 @@
-This is Alcides Albuquerque's BCB420 main wiki page.
+This is Alcides Albuquerque's BCB420 home wiki page.
 Greetings!
 
 * a.albuquerque@mail.utoronto.ca
