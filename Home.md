@@ -5,6 +5,6 @@ Greetings!
 * 3rd-year BCB and CS specialist student
 
 # Journal
-1. General Course Preparation
-
-
+[1. General Course Preparation](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/1.-General-Course-Preparation)
+[2. R Basics](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/2.-R-Basics)
+[3. Bioinformatics Basics](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/3.-Bioinfo-Basics)
