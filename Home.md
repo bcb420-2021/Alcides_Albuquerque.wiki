@@ -5,6 +5,6 @@ Greetings!
 * 3rd-year BCB and CS specialist student
 
 # Journal
-1.0 Installing Docker
+1. General Course Preparation
 
 
