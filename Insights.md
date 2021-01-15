@@ -1,0 +1,1 @@
+A page to add insights
