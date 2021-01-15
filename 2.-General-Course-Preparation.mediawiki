@@ -21,3 +21,15 @@ date completed: 2021-01-14
 * Adding license tag in addition to previous information already included
 * Adding insight page
 * Self evaluation
+
+=2.2 Course Journal=
+
+==Objective==
+Review how to struct a lab and course journal, to include media, code and to cross-reference.
+
+==Time Management==
+Time estimated: 15min
+taken: 15min
+date started: 2021-01-15
+date completed: 2021-01-14
+
