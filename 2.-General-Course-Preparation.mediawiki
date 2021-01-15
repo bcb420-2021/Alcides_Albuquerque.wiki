@@ -1,5 +1,3 @@
-_TOC_
-
 =2.1 Wiki editing=
 
 ==Objective==
