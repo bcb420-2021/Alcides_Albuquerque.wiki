@@ -58,7 +58,6 @@ taken:
 date started: 2021-01-15
 date completed: 2021-01-
 
-==Progress==
 * Making this unit the first entry on the Journal
 * Acknowledging full disclosure policy
 
