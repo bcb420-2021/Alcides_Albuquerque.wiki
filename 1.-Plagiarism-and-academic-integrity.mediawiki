@@ -1,7 +1,7 @@
-=0. Plagiarism and academic integrity=
+=1. Plagiarism and academic integrity=
 
 ==Objective==
-Reviewing how to avoid academic misconduct and how to proper cite. Please notice this page is also present at the [https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/2.-General-Course-Preparation General Course Preparation] in order to maintain the sequence of tasks.
+Reviewing how to avoid academic misconduct and how to proper cite. Please notice this page is also present at the [https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/3.-General-Course-Preparation General Course Preparation] in order to maintain the sequence of tasks.
 
 ==Time Management==
 Time estimated: 15min
