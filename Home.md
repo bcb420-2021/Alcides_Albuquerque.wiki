@@ -5,10 +5,11 @@ Greetings!
 * 3rd-year BCB and CS specialist student
 
 # Journal
-[1. Docker basics](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/1.-Docker-basics) <br>
-[2. General Course Preparation](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/2.-General-Course-Preparation) <br>
-[3. R Basics](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/3.-R-Basics) <br>
-[4. Bioinformatics Basics](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/4.-Bioinformatics-Basics)
+[1. Plagiarism and Academic Integrity](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/1.-Plagiarism-and-academic-integrity) <br>
+[2. Docker basics](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/2.-Docker-basics) <br>
+[3. General Course Preparation](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/3.-General-Course-Preparation) <br>
+[4. R Basics](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/4.-R-Basics) <br>
+[5. Bioinformatics Basics](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/5.-Bioinformatics-Basics)
 
 # Insights
 [1. OS-level virtualization](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/Virtualization-levels)
