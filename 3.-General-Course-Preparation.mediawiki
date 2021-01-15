@@ -1,4 +1,4 @@
-=2.1 Wiki editing=
+=3.1 Wiki editing=
 
 ==Objective==
 Review Wikitext markup conventions and license tagging.
@@ -20,7 +20,7 @@ date completed: 2021-01-15
 * Adding insight page
 * Self evaluation
 
-=2.2 Course Journal=
+=3.2 Course Journal=
 
 ==Objective==
 Review how to struct a lab and course journal, to include media, code and to cross-reference.
@@ -31,7 +31,7 @@ taken: 15min
 date started: 2021-01-15
 date completed: 2021-01-15
 
-=2.3 Insights=
+=3.3 Insights=
 
 ==Objective==
 Review the importance of reflection over the relative importance of the findings.
@@ -47,7 +47,7 @@ date completed: 2021-01-15
 * First insight already added
 * Noted that category tag is not implemented in GitHub
 
-=2.4 Plagiarism and academic integrity=
+=3.4 Plagiarism and academic integrity=
 
 ==Objective==
 Reviewing how to avoid academic misconduct and how to proper cite.
