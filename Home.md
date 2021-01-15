@@ -5,6 +5,7 @@ Greetings!
 * 3rd-year BCB and CS specialist student
 
 # Journal
-[1. General Course Preparation](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/1.-General-Course-Preparation) <br>
-[2. Docker](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/2.-Docker-basics) <br>
-[3. Bioinformatics Basics](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/3.-Bioinfo-Basics) <br>
+[1. Docker basics](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/1.-Docker-basics) <br>
+[2. General Course Preparation](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/2.-General-Course-Preparation) <br>
+[3. R Basics](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/3.-R-Basics) <br>
+[4. Bioinformatics Basics](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/4.-Bioinformatics-Basics)
