@@ -68,4 +68,5 @@ date completed: 2021-01-
 * [http://advice.writing.utoronto.ca/using-sources/quotations Quoting (UofT Writing Advice)]
 * [http://advice.writing.utoronto.ca/using-sources/paraphrase Paraphrasing and Summarizing (UofT Writing Advice)]
 * [http://advice.writing.utoronto.ca/using-sources/documentation Standard Documentation formats (UofT Writing Advice)]
- 
+* Three reference examples:
+* By replicating the procedure used by the Institute of Intervention Vessel, Shanghai (Maa et al, 2017, SI Materials and Methods) <ref>Maa X, Wangd H, Jie J, Xua W, Suna Y, Lia W et al. Hippo signaling promotes JNK-dependent cell migration. Proc. Natl. Acad. Sci. U.S.A. 2017; 114:1934-1939</ref>. 
