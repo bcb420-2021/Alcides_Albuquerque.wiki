@@ -82,5 +82,87 @@ date completed: 2021-01-20
    Available at: <https://github.com/bcb420-2021/Feifei_Li/wiki/1.-General-Course-Prep#Progress-2> 
    [Accessed 20 January 2021].
 
+=3.5 Data Backup=
+
+==Objective==
+Acknowledge high rate of disk failures.
+
+==Time Management==
+Time estimated: 3h
+taken: 
+date started: 2021-01-20
+date completed: 2021-01-20
+
+==Task 5==
+* Backup hard disk
+
+==Task 6==
+* Using time machine utility
+* Example file deleted and recovered
+
+
+=3.6 Network Etiquette=
+
+==Objective==
+Best practices for ethical and effective communication.
+
+==Time Management==
+Time estimated: 30min
+taken: 
+date started: 2021-01-20
+date completed: 
+
+
+=3.7 Technical Questions=
+
+==Objective==
+Review strategies for technical questioning and the concept of Minimal Working Examples (MWE's.)
+
+==Time Management==
+Time estimated: 30min
+taken: 
+date started: 2021-01-20
+date completed: 
+
+==Task 7==
+* Review the following sources:
+* [https://www.r-project.org/posting-guide.html R mailing list guide]
+* [https://stackoverflow.com/help/minimal-reproducible-example How to create a MWE]
+* [http://www.catb.org/~esr/faqs/smart-questions.html Eric Steven Raymond text on smart questioning]
+
+=3.8 Information Sources for Bioinformatics=
+
+==Objective==
+Review which are the key information source types in Bioinformatics
+
+==Time Management==
+Time estimated: 2h
+taken: 
+date started: 2021-01-20
+date completed: 
+
+==Task 8==
+* Remind concepts (already seen) in the following sources:
+* [https://bcb420-2021.github.io/General_course_prep/boris_docs/FND-BIN-Concepts.pdf Bioinformatics Concepts]
+* [https://bcb420-2021.github.io/General_course_prep/boris_docs/BIN-Info_sources.pdf Bioinformatics Sources]
+
+==Task 9==
+* Navigating Nucleic Acid Research Journal and in special the following that brings the new resources added to NCBI in 2020
+* [https://academic.oup.com/nar/article/49/D1/D10/5937080 Sayers et al. Database resources of the National Center for Biotechnology Information, Nucleic Acids Research, Volume 49, Issue D1, 8 January 2021]
+* Noticed the major increase in [https://www.ncbi.nlm.nih.gov/assembly Assembly database] entries in 2020
+* Noticing a list of [https://en.wikipedia.org/wiki/List_of_bioinformatics_journals Bioinformatics Journals]
+
+== Task 10==
+* Noticing useful forums:
+* [https://www.biostars.org/ BioStars]
+* [https://www.reddit.com/r/bioinformatics/ Reddit on Bioinformatics]
+* [https://stat.ethz.ch/mailman/listinfo/r-help R Primary Help Mailing List]
+* [https://stackoverflow.com/questions/tagged/r Stackoverflow on R]
+* [https://www.bioconductor.org/help/support/ Bioconductor support]
+* [https://stats.stackexchange.com/ Statistics StackExchange]
+
+
+=References=
+
 1. Maa X, Wangd H, Jie J, Xua W, Suna Y, Lia W et al. Hippo signaling promotes JNK-dependent cell migration. 
    Proc. Natl. Acad. Sci. U.S.A. 2017; 114:1934-1939
