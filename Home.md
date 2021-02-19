@@ -8,8 +8,7 @@ Greetings!
 [1. Plagiarism and Academic Integrity](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/1.-Plagiarism-and-academic-integrity) <br>
 [2. Docker basics](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/2.-Docker-basics) <br>
 [3. General Course Preparation](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/3.-General-Course-Preparation) <br>
-[4. R Basics](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/4.-R-Basics) <br>
-[5. Bioinformatics Basics](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/5.-Bioinformatics-Basics)
+[4. A1](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/4.-A1)
 
 # Insights
 [1. OS-level virtualization](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/Virtualization-levels)
