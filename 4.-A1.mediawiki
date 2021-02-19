@@ -1,4 +1,4 @@
-=1. Assignment 1 - Data set selection and initial Processing =
+=Assignment 1 - Data set selection and initial Processing =
 
 ==Objective==
 Select an expression dataset, clean its data, map to HUGO symbols, normalize it and interpret its relevance.
