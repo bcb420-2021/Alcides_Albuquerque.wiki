@@ -5,9 +5,9 @@ Select an expression dataset, clean its data, map to HUGO symbols, normalize it 
 
 ==Time Management==
 Time estimated: 20h
-taken: 
+taken: 25h
 date started: 2021-02-17
-date completed: 2021-01-
+date completed: 2021-02-23
 
 ==Select an expression dataset==
 * Search for multiple-sample based studies in neurodegenerative dementia
