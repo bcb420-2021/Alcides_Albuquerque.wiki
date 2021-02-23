@@ -24,3 +24,30 @@ date completed: 2021-01-
 * GSE144136 (Single-nucleus RNA-seq in the post-mortem brain in major depressive disorder) seemed especially interesting but its technology (snRNAseq) was related to the single-cell RNAseq technology for hard-to-dissect tissues, which wouldn't fit the purpose of our analysis.
 * Finally, we chose GSE125664 (Serotonin-induced hyperactivity in SSRI-resistant major depressive disorder patient-derived neurons). It is an interesting study that tries to elucidate the mechanism of SSRI-refractive Major Depressive Disorder. It has a sample size of 9, with adequate control and 2 testing groups (MDD with an without SSRI-based treatment resistance). It also provided the raw mRNA counts for analysis.
 * Reading and understanding the paper: [https://pubmed.ncbi.nlm.nih.gov/30700803 Serotonin-induced hyperactivity in SSRI-resistant major depressive disorder patient-derived neurons]
+
+==Downloading dataset==
+* Seems to have 2 data outliers of special concern in sample R_neuron_1 and R_neuron_2
+* Assessing if its prudent their removal before data normalization
+
+==Removing outliers, cleaning==
+* Many observations containing coding bugs, one in particular seems to be a common behaviour MS Excel does while converting gene names to dates
+* Removing such observations
+* Removing counts with less reads than the size of the smaller replicate
+* 59% of observations removed after this step
+* Check if this is an usual scenario
+
+==Mapping==
+* Checking if symbols are compliant with HUGO Gene Nomenclature Committee
+* Checking uniqueness of observations
+
+==Normalizing dataset==
+* We are going to use TMM (Trimmed Mean of M-values) normalization
+* Data set seems more normally distributed after normalization only for density curves for NR_neuron_1 and NR_neuron_2
+* Generating dispersion curves and variance-mean relationship plots
+* Checking why mean Vs variance negative relationship is so much clearer in variance-mean plots Vs Biological Coefficient of Variation simple plot
+* Reassess the need to remove more outliers?
+
+==Interpretation==
+* Answering key interpretation and data manipulation questions for the assignment
+* Checking broader meaning of term "replicate" in different contexts
+* Check if there are more files added to other non-GEO platforms related to this same study
