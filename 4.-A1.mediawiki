@@ -11,7 +11,7 @@ date completed: 2021-02-23
 
 ==Select an expression dataset==
 * Search for multiple-sample based studies in neurodegenerative dementia
-* After multiple tries, I have chosen [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE147218 GSE147218]
+* After multiple tries, I have chosen [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE147218 GSE147218] (edit: changed later to [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125664 GSE125664]
 * The study tries to eventually elucidate a clinically relevant biomarker differentiating Lewis body dementia from AD or PD
 * The initial part of the study seems to fit our analysis format
 * Challenge: supplemental files format not easily parsed
