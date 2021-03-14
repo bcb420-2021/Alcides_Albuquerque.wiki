@@ -16,5 +16,6 @@ date completed: 2021-
 
 ==Summarize normalization and results from A1==
 * Describe A1 for a new reader
+* Finding how to cite GEO website in bibtext and packages in R
 * Display summary statistics
 * Display descriptors informing GEO source Id
