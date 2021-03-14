@@ -17,7 +17,8 @@ date completed: 2021-
 ==Summarize normalization and results from A1==
 * Describe A1 for a new reader
 * Finding how to cite GEO website in bibtext and packages in R
-* Packages citing info can be found out by executing citation("package_name"), which then is pasted to your bibtext file
+* Packages citing info can be found out by executing citation("package_name")
+* It seems that one should complete citation identifier at that info (before the first comma) and then paste it to your bibtext file
 * Display summary statistics
 * Display descriptors informing GEO source Id
 
