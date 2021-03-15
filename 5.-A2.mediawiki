@@ -30,3 +30,5 @@ date completed: 2021-
 
 ===Statistical Significance calculation for individual genes===
 * Understanding why a creating dimensional model matrix in which one of the coefficient is linearly dependent with the other coefficients already on the model built for A1 won't add additional information: The model to correlate with significance is a linear regression model, which can't be uniquely solved by least-squares approach when there is dependency across coefficients. [https://support.bioconductor.org/p/111119/#111140 This post helped.]
+* The models still don't yield any gene that passes the corrected threshold, although more than 2000 passes the uncorrected threshold
+* Creating a model more similar to original's paper version
