@@ -10,9 +10,9 @@
 
 ==Time Management==
 Time estimated: 25h
-taken: 
+taken: 28h 
 date started: 2021-03-11
-date completed: 2021-
+date completed: 2021-03-16
 
 ==Summarize normalization and results from A1==
 * Describe A1 for a new reader
@@ -32,3 +32,47 @@ date completed: 2021-
 * Understanding why a creating dimensional model matrix in which one of the coefficient is linearly dependent with the other coefficients already on the model built for A1 won't add additional information: The model to correlate with significance is a linear regression model, which can't be uniquely solved by least-squares approach when there is dependency across coefficients. [https://support.bioconductor.org/p/111119/#111140 This post helped.]
 * The models still don't yield any gene that passes the corrected threshold, although more than 2000 passes the uncorrected threshold
 * Creating a model more similar to original's paper version
+* Using the main paper's modeling, 2306 were differentially expressed for the non-remitters VS controls analysis and 732 for the remitters VS non-remitters analysis. Computing other possible models
+* Using threshold of 0.05 due to its widely accepted marker of significance although an analysis with 0.09 for the paper's model was also tried due to the fact that the source paper uses it for one of it tests on page 801
+* Using Benjamni-Hochberg correction for multiple testing. Reason: In A1, we could filter for only 4 members of HTR gene family (which is relevant for the main paper), since we had a strict standard to cut out any mapped genes with less than 9 reads. Thus I have now decided to use Benjamni-Hochberg correction for multiple hypothesis testing due to its less stringent profile compared to Bonferoni correction.
+* No gene passed the correction, prompting for the use of functional enrichment analysis.
+* While building heat maps, conditions intentionally cluster together due to the order of processing, despite cluster argument being set to FALSE. 
+* Creating chunk of code that, when uncommented, will uncluster conditions.
+
+
+===Functional enrichment analysis (over-representaton analysis===
+* Decided to use G:profiler web interface due to having inbuilt exact fisher's test
+* Choosing the following annotation data:
+* GO biological process annotation release 2021-02-01 (with Ensembl version 102)
+* Reactome version 75 (December 2020)
+* Wikipathways (December 2020 release)
+* All electronic GO annotations were discarded and the annotation term size was restricted to 200 genes.
+* Setting all threshold to 0.05, using Benjamni-Hochberg correction for multiple hypothesis test analysis
+* ORA with Wiki Pathway results for non-remitters VS controls in up-regulated genes: 31 results 
+* ORA with Reactome results for non-remitters VS controls in up-regulated genes: 89 results
+* ORA with GO results for non-remitters VS controls in up-regulated genes:467 results
+* ORA with Wiki Pathway results for non-remitters VS controls in down-regulated genes:26 results 
+* ORA with Reactome results for non-remitters VS controls in down-regulated genes:139 results
+* ORA with GO results for non-remitters VS controls in down-regulated genes:89 results
+* ORA with Wiki Pathway results for non-remitters VS controls in all genes:175 results 
+* ORA with Reactome results for non-remitters VS controls in all genes:601 results 
+* ORA with GO results for non-remitters VS controls in all genes:962 results 
+* ORA with Wiki Pathway results for non-remitters VS remitters in up-regulated genes:12 results 
+* ORA with Reactome results for non-remitters VS remitters in up-regulated genes:28 results 
+* ORA with GO results for non-remitters VS remitters in up-regulated genes:110 results 
+* ORA with Wiki Pathway results for non-remitters VS remitters in down-regulated genes:3 results
+* ORA with Reactome results for non-remitters VS remitters in down-regulated genes: no results 
+* ORA with GO results for non-remitters VS remitters in down-regulated genes:9 results 
+* ORA with Wiki Pathway results for non-remitters VS remitters in all genes:123 results 
+* ORA with Reactome results for non-remitters VS remitters in all genes:626 results
+* ORA with GO results for non-remitters VS remitters in all genes: 981 results
+* Results on up-regulated and down-regulated were much fewer but much more significant the the ones yielded by ORA on the whole list, compatible with what was expected. 
+
+===Interpretation===
+* Dedifferentiation technique which induce the formation pluripotent stem cells (iPSCs) from skin fibroblast cells affected results. 
+* up and down regulation of several groups of genes were potentially affected by iPSCs technique. 
+* Many of the results, especially from GO annotation correlates with literature on the dedifferentiation technique.
+* Number of over represented sets on the comparison of non-remitters and controls is much higher than at the comparison of non-remitters and remitters, which is also compatible with the source study.
+* Reviewing literature comparing pharmacological-response phenotype subgroups among those affected by MDD.
+* Over-representation of eye development pathways in neurons exposed to SSRI, a finding that strongly correlate to 5-HT role in retinal process is potentially affecting results
+* Interesting finding from the current thresholded enrichment analysis: over-represented sets on opiate receptor family and monoamine transport pathways
