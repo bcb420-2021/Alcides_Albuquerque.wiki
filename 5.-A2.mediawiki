@@ -40,7 +40,7 @@ date completed: 2021-03-16
 * Creating chunk of code that, when uncommented, will uncluster conditions.
 
 
-===Functional enrichment analysis (over-representaton analysis===
+==Functional enrichment analysis (over-representaton analysis==
 * Decided to use G:profiler web interface due to having inbuilt exact fisher's test
 * Choosing the following annotation data:
 * GO biological process annotation release 2021-02-01 (with Ensembl version 102)
@@ -68,7 +68,7 @@ date completed: 2021-03-16
 * ORA with GO results for non-remitters VS remitters in all genes: 981 results
 * Results on up-regulated and down-regulated were much fewer but much more significant the the ones yielded by ORA on the whole list, compatible with what was expected. 
 
-===Interpretation===
+==Interpretation==
 * Dedifferentiation technique which induce the formation pluripotent stem cells (iPSCs) from skin fibroblast cells affected results. 
 * up and down regulation of several groups of genes were potentially affected by iPSCs technique. 
 * Many of the results, especially from GO annotation correlates with literature on the dedifferentiation technique.
