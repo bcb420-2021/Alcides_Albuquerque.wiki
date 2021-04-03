@@ -1,0 +1,20 @@
+=Assignment 3 - Data set Pathway and Network Analysis =
+
+==Objectives==
+* Conduct non-thresholded pathway analysis on ranked data yielded on Assignment 2.
+* Summarize and visualize results with Cytoscape and Enrichment map pipeline.
+* Interpret results
+* View results through additional in-depth pathway or theme analysis, post-analysis or dark matter approach.
+
+==Time Management==
+Time estimated: 25h
+taken:  
+date started: 2021-03-31
+date completed: 
+
+==Summarize normalization and scoring from A1 and A2==
+* Describe A1 for a new reader
+* Display summary statistics
+* Display descriptors informing GEO source Id
+
+==Performing non-thresholded pathway analysis==
