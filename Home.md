@@ -9,6 +9,10 @@ Greetings!
 [2. Docker basics](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/2.-Docker-basics) <br>
 [3. General Course Preparation](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/3.-General-Course-Preparation) <br>
 [4. A1](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/4.-A1)
+[5. A2](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/5.-A2)
+[5. A3](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/6.-A3)
+
+
 
 # Insights
 [1. OS-level virtualization](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/Virtualization-levels)
