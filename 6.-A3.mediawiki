@@ -16,5 +16,21 @@ date completed:
 * Describe A1 for a new reader
 * Display summary statistics
 * Display descriptors informing GEO source Id
+* Create a summary of A1 and A2 that has to be both brief and still introduce all the steps previously performed
 
 ==Performing non-thresholded pathway analysis==
+* Using RNxR_ranked_genelist.txt and RNxH_ranked_genelist.txt as .rnk files
+* using GSEA version 4.1.0, through their Java GUI, pre-ranked option.
+* Using genesets from Baderlab Geneset Collection of February 1st, 2021
+* In those using the contents from GO biological process without inferred electronic annotations (v5.7).
+* Ensembl as the platform annotation for symbol mapping as in Human_HGNC_ID_MSigDB.v7.4
+* The minimum geneset size was set to 15 and the maximum to 200. 
+* We used gene set permutation (1000 permutations)
+* Random seeds used were 1617549485725 1617549485725 for the Non-remitters Vs controls and Non-remitters Vs Remitters
+* 399 gene sets are significantly enriched on upregulation at p = 0.01
+* 598 gene sets are significantly enriched on upregulation at p = 0.05
+* 1301 / 2917 gene sets are upregulated 
+* 223 gene sets are significantly enriched on downregulation at p = 0.01
+* 369 gene sets are significantly enriched on downregulation at p = 0.05
+* Interpreting results, searching for literature to check if there is already insights on some of these results?
+
