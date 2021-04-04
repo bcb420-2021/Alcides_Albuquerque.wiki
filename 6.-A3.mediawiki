@@ -34,3 +34,6 @@ date completed:
 * 369 gene sets are significantly enriched on downregulation at p = 0.05
 * Interpreting results, searching for literature to check if there is already insights on some of these results?
 
+==Cytoscape Visualization of Gene set Enrichment Analysis==
+* Revewing Cytoscape automation
+* Creating code to automate and generate results obtained through GUI
