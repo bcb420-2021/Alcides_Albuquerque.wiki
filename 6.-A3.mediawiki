@@ -37,3 +37,17 @@ date completed:
 ==Cytoscape Visualization of Gene set Enrichment Analysis==
 * Revewing Cytoscape automation
 * Creating code to automate and generate results obtained through GUI
+* Learning how to use supporting pipeline collection
+* Understanding new AutoAnnotate features, clusterMaker2 and WordCloud integration
+* Understanding why summary table collapse run faster than classical collapsation 
+* Playing with FDR cutoff
+* Deciding best cutoffs NES
+* Understanding what kind of parsing Baderlab names goes at Cytoscape 
+* Deciding to set edge cutoff to 0.7 at the (Jaccard and Overlap mean)
+* 2515 edges remained
+* Too long processing time, decided to annotate incrementally in groups of 5 clusters
+* Analyzing central hub and central clusters
+* Many clusters due to technique artifact, major themes that are potentially relevant are Glutamate and Calcineurin interplay
+* Intricate and time consuming process of generating relevant and clean network visualization
+
+== Interpretation and results detailing ==
