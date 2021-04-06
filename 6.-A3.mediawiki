@@ -62,7 +62,7 @@ date completed:
 * Noticing central position of DLG3, which encodes for a guanylate kinase 
 * Possible role in clustering glutamate receptor at excitatory synapsis according to annotation
 * Searching literature for potentially role of DLG3 in mental disorders
-* Interesting papers found on matter such as [Clinton et al, 2004 | https://pubmed.ncbi.nlm.nih.gov/15054476]
+* Interesting papers found on matter such as [https://pubmed.ncbi.nlm.nih.gov/15054476 Clinton et al, 2004]
 * Other results unfortunately be related to side effects of the dedifferentiation techniques (iPSCs)
 * Note that on the assignment
 * Searching the network for endogenous opiate deregulation that were considered possible during our previous over-representation analysis
