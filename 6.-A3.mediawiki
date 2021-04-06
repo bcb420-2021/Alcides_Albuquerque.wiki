@@ -8,9 +8,9 @@
 
 ==Time Management==
 Time estimated: 25h
-taken:  
+taken: 18h
 date started: 2021-03-31
-date completed: 
+date completed: 2021-04-06
 
 ==Summarize normalization and scoring from A1 and A2==
 * Describe A1 for a new reader
