@@ -16,7 +16,7 @@ Quick links: <br><br>
 [3. General Course Preparation](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/3.-General-Course-Preparation) <br>
 [4. A1](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/4.-A1) <br>
 [5. A2](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/5.-A2) <br>
-[5. A3](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/6.-A3)
+[6. A3](https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/6.-A3)
 
 
 
