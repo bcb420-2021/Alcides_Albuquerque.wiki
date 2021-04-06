@@ -4,7 +4,7 @@ Greetings!
 * a.albuquerque@mail.utoronto.ca
 * 3rd-year BCB and CS specialist student
 
-Quick links: <br>
+Quick links: <br><br>
 [A1 - Dataset selection and initial processing](https://github.com/bcb420-2021/Alcides_Albuquerque/blob/main/A1_Alcides_Albuquerque.html) <br>
 [A2 - Differential Gene Expression and Preliminary ORA](https://github.com/bcb420-2021/Alcides_Albuquerque/blob/main/A2_Alcides_Albuquerque.html) <br>
 [A3 - Data set Pathway and Network Analysis](https://github.com/bcb420-2021/Alcides_Albuquerque/blob/main/A3_Alcides_Albuquerque.html)
