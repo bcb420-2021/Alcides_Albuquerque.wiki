@@ -51,3 +51,20 @@ date completed:
 * Intricate and time consuming process of generating relevant and clean network visualization
 
 == Interpretation and results detailing ==
+
+* Investigating Glutamate Pathway
+* Trying to load ranked data into Wikipathways' <AMPA receptor and synaptic plasticity> curated network.
+* Connections at the imported network and its pathway version are scarce, moving on to another approach
+* Exploring NDMA receptor-related cluster (a central hub in our network) through the GO annotation using GeneMania
+* Imported ranked data to match the gene names on this NDMA-related network.
+* Results strikingly support a glutamatergic (general) hyperactivity on SSRI-resistant VS SSRI-responsive comparison!
+* Visualize NMDA-related set protein-protein interactions through the STRINGS extension
+* Noticing central position of DLG3, which encodes for a guanylate kinase 
+* Possible role in clustering glutamate receptor at excitatory synapsis according to annotation
+* Searching literature for potentially role of DLG3 in mental disorders
+* Interesting papers found on matter such as [Clinton et al, 2004 https://pubmed.ncbi.nlm.nih.gov/15054476]
+* Other results unfortunately be related to side effects of the dedifferentiation techniques (iPSCs)
+* Note that on the assignment
+* Searching the network for endogenous opiate deregulation that were considered possible during our previous over-representation analysis
+* Central hub of differentially expressed gene sets that share the following common themes: glutamatergic activity, calcium transport and localization and calcineurin activity.
+* Discussing relevance
