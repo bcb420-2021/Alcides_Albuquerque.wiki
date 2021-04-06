@@ -5,9 +5,9 @@ Greetings!
 * 3rd-year BCB and CS specialist student
 
 Quick links: <br>
-[4. A1](https://github.com/bcb420-2021/Alcides_Albuquerque/blob/main/A1_Alcides_Albuquerque.html) <br>
-[5. A2](https://github.com/bcb420-2021/Alcides_Albuquerque/blob/main/A2_Alcides_Albuquerque.html) <br>
-[5. A3](https://github.com/bcb420-2021/Alcides_Albuquerque/blob/main/A3_Alcides_Albuquerque.html)
+[1. A1](https://github.com/bcb420-2021/Alcides_Albuquerque/blob/main/A1_Alcides_Albuquerque.html) <br>
+[2. A2](https://github.com/bcb420-2021/Alcides_Albuquerque/blob/main/A2_Alcides_Albuquerque.html) <br>
+[3. A3](https://github.com/bcb420-2021/Alcides_Albuquerque/blob/main/A3_Alcides_Albuquerque.html)
 
 
 # Journal
