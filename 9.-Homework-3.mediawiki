@@ -12,7 +12,7 @@ date completed:
 
 ==Exploration summary==
 * Using [https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk this ranked list] which compares mesenchymal and immunoreactive ovarian cancer subtypes, where positive scores represent mesenchymal-classified genes and negative scores represent immunoreactive-classified genes.
-* Using genesets from the baderlab geneset collection from March 1, 2021 with GO-BP, no inferred electronic annotations and pathways [http://download.baderlab.org/EM_Genesets available here ].
+* Using genesets from the baderlab geneset collection from March 1, 2021 with GO-BP, no inferred electronic annotations and pathways [http://download.baderlab.org/EM_Genesets available here ], especifically at [http://download.baderlab.org/EM_Genesets/March_01_2021/Human/symbol/GO/ this subfolder].
 * Geneset size minimum of 15 and maximum of 200
 * Gene set permutation as correction method
 
