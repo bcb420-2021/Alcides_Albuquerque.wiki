@@ -19,8 +19,8 @@ date completed:
 * Reason for using GO-BP without inferred electronic annotations and pathways: electronic annotations are not curated and may induce less reliable results. They should be considered only after an initial analysis with well-curated sources.
 * Reason for using Baderlab-sourced .gmt files: they are updated before the .gmt files associated with GSEA usually are
 * Reason for using limit to geneset size: terms with larger gene sets tend to be the result of hierarchical up propagation, adding few value to the results, while very small gene set sizes represent a weaker signal in the context of a GSEA analysis
-* Reason for using Gene set permutation as correction method for multiple comparisons: the alternative of using phenotype permutation was designed for micro-array studies, not directly applicable to our RNAseq experiment. Gene set permutation uses randomization at the level of the gene sets, to generate hundreds of simulated comparisons in order to establish statistical significance. <br>
-* Top gene set returned for the Mesenchymal: COLLAGEN FIBRIL ORGANIZATION: <br>
+* Reason for using Gene set permutation as correction method for multiple comparisons: the alternative of using phenotype permutation was designed for micro-array studies, not directly applicable to our RNAseq experiment. Gene set permutation uses randomization at the level of the gene sets, to generate hundreds of simulated comparisons in order to establish statistical significance. 
+* Top gene set returned for the Mesenchymal: COLLAGEN FIBRIL ORGANIZATION: 
 Enrichment Score (ES): 0.8839284 <br>
 Normalized Enrichment Score (NES): 2.4282343 <br>
 Nominal p-value: 0.0 <br>
@@ -28,7 +28,7 @@ FDR q-value: 0.0 <br>
 top gene: COL16A1 (COLLAGEN, TYPE XVI, ALPHA-1) <br>
 76 genes at this gene set leading edge <br>
 
-* Top gene set returned for the Immunoreactive subtype: CELLULAR RESPONSE TO TYPE I INTERFERON <br>
+* Top gene set returned for the Immunoreactive subtype: CELLULAR RESPONSE TO TYPE I INTERFERON: 
 Enrichment Score (ES): -0.8235231 <br>
 Normalized Enrichment Score (NES): -2.6668255 <br>
 Nominal p-value: 0.0 <br>
