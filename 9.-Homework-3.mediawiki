@@ -6,9 +6,9 @@
 
 ==Time Management==
 Time estimated: 1h <br>
-taken:  <br>
+taken: 2h <br>
 date started: 2021-04-08 <br>
-date completed: 
+date completed: 2021-04-09
 
 ==Exploration summary==
 * Using [https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk this ranked list] which compares mesenchymal and immunoreactive ovarian cancer subtypes, where positive scores represent mesenchymal-classified genes and negative scores represent immunoreactive-classified genes.
