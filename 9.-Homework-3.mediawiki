@@ -15,5 +15,9 @@ date completed:
 * Using genesets from the baderlab geneset collection from March 1, 2021 with GO-BP, no inferred electronic annotations and pathways [http://download.baderlab.org/EM_Genesets available here ], especifically, at [http://download.baderlab.org/EM_Genesets/March_01_2021/Human/symbol/GO/ this subfolder].
 * Geneset size minimum of 15 and maximum of 200
 * Gene set permutation as correction method
+* Reason for using GO-BP without inferred electronic annotations and pathways: electronic annotations are not curated and may induce less reliable results. They should be considered only after an initial analysis with well-curated sources.
+* Reason for using Baderlab-sourced .gmt files: they are updated before the .gmt files associated with GSEA usually are
+* Reason for using limit to geneset size: terms with larger gene sets tend to be the result of hierarchical up propagation, adding few value to the results, while very small gene set sizes represent a weaker signal in the context of a GSEA analysis
+* Reason for using Gene set permutation as correction method for multiple comparisons: the alternative of using phenotype permutation was designed for micro-array studies, not directly applicable to our RNAseq experiment. Gene set permutation uses randomization at the level of the gene sets, to generate hundreds of simulated analysis to be compared in order to establish statistical significance.
 
 
