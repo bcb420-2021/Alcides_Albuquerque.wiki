@@ -20,7 +20,7 @@ date completed:
 * Reason for using Baderlab-sourced .gmt files: they are updated before the .gmt files associated with GSEA usually are
 * Reason for using limit to geneset size: terms with larger gene sets tend to be the result of hierarchical up propagation, adding few value to the results, while very small gene set sizes represent a weaker signal in the context of a GSEA analysis
 * Reason for using Gene set permutation as correction method for multiple comparisons: the alternative of using phenotype permutation was designed for micro-array studies, not directly applicable to our RNAseq experiment. Gene set permutation uses randomization at the level of the gene sets, to generate hundreds of simulated comparisons in order to establish statistical significance. 
-<br><br>
+<br>
 * Top gene set returned for the Mesenchymal: COLLAGEN FIBRIL ORGANIZATION: 
 Enrichment Score (ES): 0.8839284 <br>
 Normalized Enrichment Score (NES): 2.4282343 <br>
