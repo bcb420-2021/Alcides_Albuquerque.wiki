@@ -1,1 +1,17 @@
 =Homework 2=
+
+==Objectives==
+* Use a given thresholded gene list to run an over-representation analysis using g:profiler
+* Explore results
+
+==Time Management==
+Time estimated: 1h <br>
+taken: <br>
+date started: 2021-04-08 <br>
+date completed: 
+
+==Exploration summary==
+* Running ORA at [https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt this gene list] with annotations from Reactome, Go biologoical process and Wiki pathways, using Benjamini hochberg for multiple hypothesis test correction.
+
+
+
