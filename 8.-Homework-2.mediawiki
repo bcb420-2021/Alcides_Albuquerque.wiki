@@ -13,23 +13,13 @@ date completed: 2021-04-09
 ==Exploration summary==
 * Running ORA at [https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt this gene list] with annotations from Reactome, Go biologoical process and Wiki pathways, using Benjamini hochberg for multiple hypothesis test correction.
 
-* Top term return for each data source:
-- GO-BP: immune response
-- Reactome: Immune System
-- Wiki Pathways: Allograft rejection
+* Top term return for each data source: GO-BP: immune response; Reactome: Immune System; Wiki Pathways: Allograft rejection
 
-* Number of genes in each of the gene sets above:
-- immune response in GO-BP: 2326
-- Immune System in Reactome: 2116
-- Allograft rejection in Wiki Pathways: 89
+* Number of genes in each of the gene sets above: immune response in GO-BP: 2326; Immune System in Reactome: 2116; Allograft rejection in Wiki Pathways: 89
 
-* Number of genes in my query and in the above gene sets:
-- immune response in GO-BP: 283
-- Immune System in Reactome: 222
-- Allograft rejection in Wiki Pathways: 33
+* Number of genes in my query and in the above gene sets: immune response in GO-BP: 283; Immune System in Reactome: 222; Allograft rejection in Wiki Pathways: 33
 
-* Filtering gene sets to 5 and 200 genes in size:
-- Much more significant terms returned such as "cellular response to interferon-gamma" and "Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell," while Wiki Pathways top result remains.
+* Filtering gene sets to 5 and 200 genes in size: Much more significant terms returned such as "cellular response to interferon-gamma" and "Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell," while Wiki Pathways top result remains.
 
 *The transcriptional pattern seems to favour the immunoreactive ovarian tumor subtype.
 
