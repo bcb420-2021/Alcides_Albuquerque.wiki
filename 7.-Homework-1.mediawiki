@@ -4,9 +4,9 @@
 Find and explore an annotation data set for human genes.
 
 ==Time Management==
-Time estimated: 1h
-taken: 1h
-date started: 2021-04-09
+Time estimated: 1h <br>
+taken: 1h <br>
+date started: 2021-04-09 <br>
 date completed: 2021-04-09
 
 ==Exploration summary==
