@@ -1,1 +1,13 @@
 =Homework 3=
+
+==Objectives==
+* Use a given non-thresholded gene list to run a SEA preranked analysis
+* Explore results
+
+==Time Management==
+Time estimated: 1h <br>
+taken:  <br>
+date started: 2021-04-08 <br>
+date completed: 
+
+==Exploration summary==
