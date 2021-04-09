@@ -5,8 +5,21 @@ Find and explore an annotation data set for human genes.
 
 ==Time Management==
 Time estimated: 1h
-taken: 
+taken: 1h
 date started: 2021-04-09
-date completed: 2021-04-
+date completed: 2021-04-09
 
 ==Exploration summary==
+* Data set chosen: humsavar
+
+* The data set contains human genes missense variants, annotated with pathogenicity of that variant and the literature-curated disease name associated with it.
+
+* It is a Swiss-Prot Protein Knowledge base / EBI, Geneva, with last published date of 07-Apr-2021
+
+* It has been updated at a frequency of one every 2 months
+
+* Available through web [https://www.uniprot.org/docs/humsavar here] or through ftp [ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/variants here]
+
+* The data is formatted as a partially tab separated file such as the one [https://www.uniprot.org/docs/humsavar.txt here].
+
+* The data set includes the gene identifiers corresponding to UniprotKB/Swiss-prot entries, the especific variant (which aa is mutated and where) and the variant classification (likely pathogenic/pathogenic, likely benign/benign or uncertain) together with the curated disease name associated.
