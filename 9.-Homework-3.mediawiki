@@ -28,7 +28,7 @@ Nominal p-value: 0.0 <br>
 FDR q-value: 0.0 <br>
 top gene: COL16A1 (COLLAGEN, TYPE XVI, ALPHA-1) <br>
 76 genes at this gene set leading edge <br>
-<br><br>
+<br>
 * Top gene set returned for the Immunoreactive subtype: CELLULAR RESPONSE TO TYPE I INTERFERON: 
 Enrichment Score (ES): -0.8235231 <br>
 Normalized Enrichment Score (NES): -2.6668255 <br>
