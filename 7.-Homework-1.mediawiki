@@ -1,1 +1,12 @@
 =Homework 1=
+
+==Objectives==
+Find and explore an annotation data set for human genes.
+
+==Time Management==
+Time estimated: 1h
+taken: 
+date started: 2021-04-09
+date completed: 2021-04-
+
+==Exploration summary==
